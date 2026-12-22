@@ -1,0 +1,5 @@
+dataset,pathway,state,setpoint_C,share_of_missed_pct,share_of_false_positive_pct,ppv_excluding_both_pct,missed_excluding_both_min
+holdout,ble,cold,2,87.82051282051282,40.68441064638783,91.31403118040089,19
+holdout,ble,hot,8,28.571428571428573,90.96774193548387,96.8609865470852,90
+holdout,bme280,cold,2,84.40860215053763,0.0,99.8162890385793,29
+holdout,bme280,hot,8,57.142857142857146,78.16901408450704,97.79359430604983,12

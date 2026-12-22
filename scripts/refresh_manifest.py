@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EXCLUDED_PARTS = {".git", ".ipynb_checkpoints", "__pycache__"}
+EXCLUDED_PARTS = {".git", ".idea", ".ipynb_checkpoints", "__pycache__"}
 EXCLUDED_NAMES = {"MANIFEST.csv", ".DS_Store"}
 
 
@@ -26,7 +26,7 @@ files = sorted(
     and not path.name.startswith("._")
     and not path.relative_to(ROOT).as_posix().startswith("outputs/run_artifacts/")
     # Jupyter may save the notebook after this final cell runs.
-    and path.suffix != ".ipynb"
+    and path.suffix not in {".ipynb", ".pyc", ".tmp", ".bak"}
 )
 
 with (ROOT / "MANIFEST.csv").open("w", newline="") as stream:

@@ -1,0 +1,9 @@
+dataset,pathway,state,reference,estimated,matched,missed,false_positive
+holdout,ble,cold,2,2,2,0,0
+holdout,ble,hot,2,2,2,0,0
+holdout,bme280,cold,2,2,2,0,0
+holdout,bme280,hot,2,2,2,0,0
+prospective,ble,cold,0,0,0,0,0
+prospective,ble,hot,0,0,0,0,0
+prospective,bme280,cold,0,0,0,0,0
+prospective,bme280,hot,0,0,0,0,0

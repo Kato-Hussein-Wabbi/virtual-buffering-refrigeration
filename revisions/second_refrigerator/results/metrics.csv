@@ -1,0 +1,5 @@
+pathway,probe,n,rmse_C,cold_reference_min,cold_identified_min,cold_identified_pct,cold_reference_alarms,cold_estimated_alarms,cold_reference_activation,cold_estimated_activation,cold_delay_min,cold_matched,cold_missed,cold_false_positive,hot_reference_min,hot_identified_min,hot_identified_pct,hot_reference_alarms,hot_estimated_alarms,hot_matched,hot_missed,hot_false_positive
+BLE,P2,3852,1.7322441729771414,,,,,,,,,,,,,,,,,,,
+BLE_postprocessed,P2,3852,0.5678602144907074,328.0,313.0,95.42682926829268,1.0,1.0,2026-12-17 05:16:00,2026-12-17 05:23:00,7.0,1.0,0.0,0.0,228.0,197.0,86.40350877192982,0.0,0.0,0.0,0.0,0.0
+Centre,P2,3912,0.21418426389094963,328.0,309.0,94.20731707317073,1.0,1.0,2026-12-17 05:16:00,2026-12-17 05:23:00,7.0,1.0,0.0,0.0,228.0,199.0,87.28070175438596,0.0,0.0,0.0,0.0,0.0
+Lower_front_right,P1,3912,0.4198268466530704,464.0,451.0,97.19827586206897,1.0,1.0,2026-12-17 04:56:00,2026-12-17 05:01:00,5.0,1.0,0.0,0.0,136.0,115.0,84.55882352941177,0.0,0.0,0.0,0.0,0.0
